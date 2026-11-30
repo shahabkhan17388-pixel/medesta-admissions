@@ -1,35 +1,34 @@
-# MEDESTA Global Education
+# MEDESTA Global Education website
 
-Responsive static website for MEDESTA, focused on helping international students explore higher-education opportunities in Kyrgyzstan.
+Static, responsive multi-page website for MEDESTA Global Education.
+
+## Pages
+- `index.html` — Home
+- `study-in-kyrgyzstan.html` — Country guide for international students
+- `mbbs-in-kyrgyzstan.html` — MBBS / General Medicine guide
+- `universities.html` — Independent university information directory
+- `admissions.html` — International admission process
+- `about.html` — Consultancy profile
+- `contact.html` — Student enquiry form
+
+## Assets
+- `assets/medesta-logo.svg` — Transparent vector wordmark, no raster background
+- `assets/site.css` — Responsive design system
+- `assets/site.js` — Mobile navigation and WhatsApp enquiry interaction
 
 ## Brand
-- Deep navy: #082B4C
-- Bright blue: #159FE8
-- White: #FFFFFF
-- Tagline: Your Gateway to International Education
-- Domain: medesta-admissions.com
+- Deep navy: `#082B4C`
+- Bright blue: `#159FE8`
+- White: `#FFFFFF`
 
-## Included
-- Responsive landing page
-- Medicine, engineering, business and other study pathways
-- University selection and recognition-check guidance
-- Step-by-step admissions process
-- Initial document checklist
-- USD first-year budget calculator
-- FAQ section
-- Student enquiry form that prepares a WhatsApp message
-- WhatsApp contact: +996 503 004 941
-- SEO metadata and legal disclaimer
+## Deployment
+GitHub Pages deploys from `main` at repository root. Custom domain: `medesta-admissions.com`.
 
-## Publish with GitHub Pages
-1. Open repository Settings → Pages.
-2. Under Build and deployment, choose Deploy from a branch.
-3. Select branch main and folder /(root), then Save.
-4. Add medesta-admissions.com as the custom domain in Pages.
-5. At your domain registrar, configure the DNS records GitHub Pages displays. Follow the current GitHub Pages custom-domain instructions for apex A/AAAA records and the www CNAME.
-6. Wait for DNS verification, then enable Enforce HTTPS.
+## Enquiry behaviour
+The contact form opens WhatsApp with a prepared message. The visitor must review and press Send. The static website does not store leads or uploaded documents.
 
-## Important
-The enquiry form opens WhatsApp with a pre-filled message; the visitor must review and press Send. It does not store submissions in a database. A secure backend/CRM is required for saved applications, document uploads or an admin dashboard.
+## Editorial and compliance notes
+University profiles are informational, not rankings, endorsements or representation agreements. Program, fee, accreditation, recognition, visa and admission information changes. Verify the exact institution, campus, program and current conditions directly with official university websites, the Kyrgyz Republic's EduGate portal and the applicant's home-country regulator. No admission, visa, professional licensing or recognition outcome is guaranteed.
 
-Verify every university's current accreditation, recognition, program availability, fees, admission requirements and visa rules with the relevant official institution or authority. Do not promise admission or visa approval.
+## SEO
+Each page has a page-specific title, description and canonical URL. `sitemap.xml` and `robots.txt` are provided. Submit the sitemap in Google Search Console after the domain is accessible.
